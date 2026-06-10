@@ -1,0 +1,94 @@
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --Grey700: hsl(0, 0%, 20%);
+  --Grey800: hsl(0, 0%, 12%);
+  --Grey900: hsl(0, 0%, 8%);
+  --attribution: hsl(228, 45%, 44%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--Grey900);
+  height: 100vh;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.875rem;
+}
+
+.card {
+  background-color: var(--Grey800);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+  padding: 40px 40px;
+  width: 385px;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile img {
+  width: 90px;
+  border-radius: 50%;
+}
+
+.profile p {
+  color: var(--white);
+  font-size: 0.875rem;
+}
+
+.info h1 {
+  color: var(--white);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.info p {
+  color: var(--green);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.socials {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.socials a {
+  background-color: var(--Grey700);
+  color: var(--white);
+  border-radius: 5px;
+  display: block;
+  font-weight: 500;
+  padding: 10px 0;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  background-color: var(--green);
+  color: var(--Grey800);
+}
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+.attribution a {
+  color: var(--attribution);
+}
